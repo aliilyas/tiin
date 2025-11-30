@@ -24,18 +24,6 @@ public class Main {
 
 Visit `http://localhost:8080/hello` to see your API in action.
 
-## Installation
-
-### Maven
-
-```xml
-<dependency>
-    <groupId>io.tiin</groupId>
-    <artifactId>webserver</artifactId>
-    <version>1.0-SNAPSHOT</version>
-</dependency>
-```
-
 ### Requirements
 
 - Java 21 or higher
